@@ -1,0 +1,247 @@
+:root {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  color: #1f2937;
+  background: #fff;
+}
+body {
+  margin: 0;
+  background: #fff;
+}
+.brand {
+  font-size: 1.45rem;
+  letter-spacing: -1px;
+}
+.brand span {
+  color: #526fe5;
+}
+.nav-link {
+  font-weight: 500;
+}
+.btn-primary {
+  background: #526fe5;
+  border-color: #526fe5;
+}
+.btn-primary:hover {
+  background: #405bd0;
+  border-color: #405bd0;
+}
+.hero {
+  background: linear-gradient(120deg, #f5f7ff, #fff 65%);
+  overflow: hidden;
+}
+.hero-art {
+  height: 390px;
+  position: relative;
+  border-radius: 28px;
+  background: #e9e4dc;
+  overflow: hidden;
+  box-shadow: 0 25px 60px #25345b20;
+}
+.room-wall {
+  position: absolute;
+  inset: 0 0 23% 0;
+  background: #d6c5b3;
+}
+.room-window {
+  position: absolute;
+  z-index: 1;
+  left: 9%;
+  top: 12%;
+  width: 24%;
+  height: 44%;
+  background: linear-gradient(
+    90deg,
+    #b9d5e9 48%,
+    #fff 49%,
+    #fff 52%,
+    #b9d5e9 53%
+  );
+  border: 12px solid #fff;
+  box-shadow: 0 5px 15px #0002;
+}
+.room-frame {
+  position: absolute;
+  right: 15%;
+  top: 15%;
+  width: 26%;
+  height: 35%;
+  border: 12px solid #fff;
+  background: #a9b79b;
+  box-shadow: 0 5px 15px #0002;
+}
+.room-sofa {
+  position: absolute;
+  bottom: -9%;
+  left: 25%;
+  width: 55%;
+  height: 35%;
+  border-radius: 35px 35px 0 0;
+  background: #7c8eaa;
+  box-shadow: inset 0 12px #91a1b9;
+}
+.colour-chip {
+  position: absolute;
+  width: 62px;
+  height: 62px;
+  border-radius: 18px;
+  box-shadow: 0 8px 22px #0002;
+  transform: rotate(-10deg);
+}
+.chip-one {
+  background: #a8b99a;
+  right: 7%;
+  bottom: 12%;
+}
+.chip-two {
+  background: #e7aeb6;
+  right: 22%;
+  bottom: 5%;
+}
+
+.chip-three {
+  background: #91bde0;
+  right: 2%;
+  bottom: 32%;
+}
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #526fe5;
+}
+.step-card,
+.studio-panel,
+.auth-card,
+.empty-state {
+  border: 1px solid #e9ebf2;
+  border-radius: 18px;
+  padding: 24px;
+  background: #fff;
+}
+.step-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #eef0ff;
+  color: #526fe5;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+}
+.footer {
+  border-top: 1px solid #eceef3;
+  background: #fafbff;
+}
+.auth-wrap {
+  padding: 65px 12px;
+}
+.auth-card {
+  max-width: 470px;
+  padding: 32px;
+  box-shadow: 0 15px 45px #202b5010;
+}
+.form-control {
+  padding: 0.7rem 0.85rem;
+}
+.preview-stage {
+  width: 100%;
+  min-height: 390px;
+  position: relative;
+  overflow: hidden;
+  border: 2px dashed #d9deeb;
+  border-radius: 14px;
+  background: #f8f9fc;
+  display: grid;
+  place-items: center;
+}
+.upload-placeholder {
+  text-align: center;
+  cursor: pointer;
+  padding: 45px 15px;
+}
+.upload-symbol {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #eef0ff;
+  color: #526fe5;
+  font-size: 2rem;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+}
+.room-photo {
+  width: 100%;
+  height: 100%;
+  max-height: 560px;
+  object-fit: contain;
+  display: block;
+}
+.wall-overlay {
+  position: absolute;
+  border: 2px solid #fff9;
+  box-shadow: 0 0 0 9999px #00000008;
+  pointer-events: none;
+}
+.colour-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+.colour-swatch {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px #dfe2eb;
+  cursor: pointer;
+}
+.colour-swatch.active {
+  outline: 3px solid #526fe5;
+  outline-offset: 2px;
+}
+.colour-preview {
+  width: 25px;
+  height: 25px;
+  border-radius: 7px;
+  display: inline-block;
+  border: 1px solid #0001;
+  flex: 0 0 auto;
+}
+.project-card {
+  border: 1px solid #e9ebf2;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 100%;
+}
+.project-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+.empty-state {
+  text-align: center;
+  padding: 55px 20px;
+}
+@media (max-width: 767px) {
+  .hero-art {
+    height: 280px;
+  }
+  .display-4 {
+    font-size: 2.6rem;
+  }
+  .preview-stage {
+    min-height: 280px;
+  }
+  .studio-panel {
+    padding: 17px;
+  }
+  .colour-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
