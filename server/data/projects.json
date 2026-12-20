@@ -12,19 +12,5 @@
       "height": 59
     },
     "createdAt": "2026-12-19T15:36:11.888Z"
-  },
-  {
-    "id": "461bb9b3-6994-439b-afba-e84e13fc50ef",
-    "userId": "guest",
-    "title": "My room design",
-    "imageUrl": "http://localhost:5000/uploads/1797694490969-painted-room.png",
-    "color": "#F2E9D8",
-    "overlay": {
-      "x": 12,
-      "y": 15,
-      "width": 76,
-      "height": 55
-    },
-    "createdAt": "2026-12-19T15:34:51.046Z"
   }
 ]
